@@ -1,0 +1,13 @@
+project_id: P73
+author: Gaurav
+university_roll_number: "24020570058"
+institution: Ramanujan College, University of Delhi
+programme: B.Sc. (Hons.) Computer Science
+semester: VI
+supervisor: Dr. Nikhil Kumar Rajput
+title: "Forecasting Monthly Foreign Tourist Arrivals and Seasonal Clustering of Source Countries in India"
+article_type: Applied/Application Paper
+repository: https://github.com/GAURAVSri123/India-Tourism-ML-Project
+source_dataset: "Ministry of Tourism, Government of India, India Tourism Data Compendium 2025"
+data_access_date: "2026-11-26"
+data_reuse_status: "Compendium states © 2025 Ministry of Tourism, Government of India; no open reuse licence for the exact tables was identified in checked materials. Free access does not itself grant republication permission; confirm terms/permission before redistribution."
